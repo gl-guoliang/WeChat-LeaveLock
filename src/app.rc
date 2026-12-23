@@ -9,9 +9,9 @@ BEGIN
   BEGIN
     BLOCK "040904B0"
     BEGIN
-      VALUE "FileDescription", "WeChat Pair Lock (unofficial)"
+      VALUE "FileDescription", "WeChat LeaveLock (unofficial)"
       VALUE "FileVersion", "1.0.0"
-      VALUE "ProductName", "WeChat Pair Lock"
+      VALUE "ProductName", "WeChat LeaveLock"
       VALUE "ProductVersion", "1.0.0"
     END
   END
