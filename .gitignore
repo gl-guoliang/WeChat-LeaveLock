@@ -1,0 +1,11 @@
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.zip
+verify
+/build/
+/dist/
+.vscode/
+.idea/
